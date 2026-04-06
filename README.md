@@ -8,6 +8,8 @@
 
 **Dataset:** ~2.95 million tweets from 2,843 Twitter handles linked to Russia's Internet Research Agency (IRA), provided by FiveThirtyEight and Clemson University researchers Darren Linvill and Patrick Warren.
 
+**Conclusion:** The outcome provides strong, data-driven evidence of a coordinated Russian influence operation targeting the 2016 US presidential election.
+
 ---
 
 ## Charts
